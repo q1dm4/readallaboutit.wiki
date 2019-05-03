@@ -54,11 +54,22 @@ The output should look something like:
 
 Now you can install all the Python dependencies, make sure you're still in the directory of RocketMap:
 
-Windows:
+**Windows:**
+
+before the requirements doc, I had to manually cyton
+
+* pip install cython.
+
+Additionally I had to manually install Pyproj using a whl
+* Install Pyproj on windows
+* https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyproj 
+* pyproj‑1.9.6‑cp27‑cp27m‑win32.whl
+
+Now follow the install for the requirements doc
 
 * pip install -r requirements.txt
 
-Linux/OSX:
+**Linux/OSX:**
 
 *   sudo -H pip install -r requirements.txt
 
