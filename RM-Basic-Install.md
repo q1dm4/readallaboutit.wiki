@@ -101,12 +101,33 @@ If that doesn't happen, you can directly run the build process:
   * npm run build
 
 
-Basic Launching
+## Basic Launching
 ***************
 
-Once those have run, you should be able to start using the application, make sure you're in the directory of RocketMap then:
+You need to have a few things in place in order to launch
+* Go to the configs folder, and open config.ini.example
+* Rename to config.ini
+* Modify these lines
+* * Database Settings, db name, db user, dg pass
+* * Location
 
-*   python ./runserver.py --help
+To launch, run with the -os switch.  This launches the web portion only.
+* python runserver.py -os
+
+Once your setup is running, open your browser to http://localhost:5000 and your pokemon will begin to show up! Happy hunting!
+# http://localhost:5000 
+
+## Updating the Application
+************************
+
+You can update with a few quick commands:
+
+*   git pull
+*   pip install -r requirements.txt --upgrade (Prepend sudo -H on Linux)
+*   npm run build
+
+
+### $$$$$$$$$$$$ Deprecated, kept for reference $$$$$$$$$$$$$$$
 
 Read through the available options and set all the required CLI flags to start your own server. At a minimum you will need to provide a location, account login credentials, and a :doc:`google maps key <google-maps>`.
 
@@ -116,10 +137,6 @@ The most basic config you could use would look something like this:
  -l "a street address or lat/lng coords here" -k "MAPS_KEY_HERE" \
 
 Let's run through this startup command to make sure you understand what flags are being set.
-
-Once your setup is running, open your browser to http://localhost:5000 and your pokemon will begin to show up! Happy hunting!
-# http://localhost:5000 
-
 Things to Know
 **************
 
@@ -132,16 +149,7 @@ Things to Know
  * A few tools to help you along the way are located `here. <https://rocketmap.readthedocs.io/en/develop/extras/Community-Tools.html>`_
 
 
-Updating the Application
-************************
 
-RocketMap is a very active project and updates often. You can follow the `latest changes <https://github.com/RocketMap/RocketMap/commits/develop>`_ to see what's changing.
-
-You can update with a few quick commands:
-
-*   git pull
-*   pip install -r requirements.txt --upgrade (Prepend sudo -H on Linux)
-*   npm run build
 
 Watch the `latest changes <https://github.com/RocketMap/RocketMap/commits/develop>`_ on `Discord <https://discord.gg/RocketMap>`_ to know when updating will require commands other than above.
 
