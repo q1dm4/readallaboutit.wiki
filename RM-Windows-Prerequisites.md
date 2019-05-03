@@ -1,3 +1,4 @@
+_all credit goes to https://rocketmap.readthedocs.io/  all documentation was taken from there and modified for forks of the master._
 # Windows Prerequisites
 In order to run the project, you will need Python, pip and the project dependencies.
 
