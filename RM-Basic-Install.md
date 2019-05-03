@@ -56,7 +56,7 @@ Now you can install all the Python dependencies, make sure you're still in the d
 
 **Windows:**
 
-before the requirements doc, I had to manually cyton
+before the requirements doc, I had to manually cython
 
 * pip install cython.
 
