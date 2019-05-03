@@ -1,4 +1,4 @@
-
+_all credit goes to https://github.com/Map-A-Droid/MAD all documentation was taken from there and modified._
 ## Information
 * [Website](https://www.maddev.de/) - For general information
 * [Discord](https://discord.gg/7TT58jU) - For general support
