@@ -64,14 +64,37 @@ Here are the configuration options for RGC
 -----3.3. You can obtain a token by clicking on `Get Token` in PogoDroid and sending the command `!settoken <your_token>` to the MAD Discord Bot.
 
 -----------So this part I only documented after I already had one phone setup.  
+
 -----------3.3.1. Click "Get Refresh Token", then when you get to the next page it will tell you to copy a password and API Token.  Copy both, put them in a notepad (if you dont have a notepad app, nows the time to get one).  I think the API is useless, but still copy/paste both.  
+
 -----------3.3.2. On next screen login with the password they just gave you.  Click "Passwords" on the top.
+
 -----------3.3.3. On the password page it should tell you your Device Count allowed.  Below that it shows you the password for your phones.  If your adding a new phone, create a new password.  Copy that into a notepad.  Logout of this whole thing.
+
 -----------3.3.4. Go back to PogoDroid.  Use your email address and that new "Device Password" you setup in the previous step to login.
 
-4. Turn on Airplane mode and make sure Wifi is still connected.
+4. Now time to configure PogoDroid
 
-5. Before we finish, go inside of Magisk and run the Safetynet Check one last time.  You need to see all green before proceeding.
+**External Communication Section**
+* -Disable external comm = Off
+* -Post Destination = `http://ipofyourserver:8000`
+* -Post Origin = give your phone a name
+* -Disable last sent notifications = On
+* -Auth = Off
+
+**External Communication Section**
+* -Broken: Repackage - don't touch
+* -Export Settings - don't touch
+* -Injection Delay - don't touch
+* -Lower SELinux to permissive = On
+* -Full daemon mode = On
+* -Start Pogodoid with a delay (seconds) - don't touch
+* -Enable OOm override = On
+* -Test feature: Mock location patching = Off
+
+5. Turn on Airplane mode and make sure Wifi is still connected.
+
+6. Before we finish, go inside of Magisk and run the Safetynet Check one last time.  You need to see all green before proceeding.
 
 #### Rubberbanding
 If you are experiencing weird and quick GPS jumps to the actual location from the phone, you can try these steps to fix it.
