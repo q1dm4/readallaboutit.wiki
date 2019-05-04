@@ -11,14 +11,16 @@ You need a device (phone) with root, running Lineage OS, with Magisk, PogoDroid 
 
 3.1. Repackage the MagiskManager App and add to Magisk Hide. Make sure to delete the folder `/sdcard/MagiskManager` after repackaging.
 
-#### Applications
-##### Pogo, RGC, PogoDroid
+### Applications - Pogo, RGC, PogoDroid
+#### Pogo
 1. Pogo - Install the PoGo app from the Play Store.
 
 -----1.1. Add Pogo to Magisk Hide
 
 -----1.2. Inside of Magisk run the Safetynet Check.  You need to see all green.
 >It's necessary to pass the Safetynet check to run the game on rooted phones. Check the Safetynet status in the MagiskManager App.
+
+#### RGC
 
 2. RGC - Install [RGC (Remote GPS Controller)](https://github.com/Map-A-Droid/MAD/blob/master/APK/RemoteGpsController.apk)
  
@@ -49,6 +51,8 @@ You need a device (phone) with root, running Lineage OS, with Magisk, PogoDroid 
 * -Start RGC Delay = 0
 * -Start services on appstart = On
 * -Start mediaprojection on appstart = Off
+
+#### PogoDroid
 
 3. PogoDroid - Install [PogoDroid](https://www.maddev.de/apk/PogoDroid.apk) (only necessary for MITM mode) on the phone.
  
