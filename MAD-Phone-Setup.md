@@ -30,7 +30,8 @@ You need a device (phone) with root, running Lineage OS, with Magisk, PogoDroid 
 
 -----2.3. In Lineage go into `Settings`, `Developer Options`.  Click on `Select mock location App`, select RGC.
 
------2.4. Here are the configuration options for RGC
+-----2.4. Open RGC, grant it super user rights if asked.  Select allow for anything it asks access for.
+Here are the configuration options for RGC
 
 **Socket section**
 * -Socket = `ws://ipofyourserver:8080`
