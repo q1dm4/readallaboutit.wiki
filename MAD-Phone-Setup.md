@@ -78,7 +78,7 @@ Here are the configuration options for RGC
 **External Communication Section**
 * -Disable external comm = Off
 * -Post Destination = `http://ipofyourserver:8000`
-* -Post Origin = give your phone a name
+* -Post Origin = Make this match what you put in RGC
 * -Disable last sent notifications = On
 * -Auth = Off
 
