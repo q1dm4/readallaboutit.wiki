@@ -57,7 +57,7 @@ Here are the configuration options for RGC
 
 3. PogoDroid - Install [PogoDroid](https://www.maddev.de/apk/PogoDroid.apk) (only necessary for MITM mode) on the phone.
  
------3.1. Configure the POST destination for PogoDroid as `http://ipofyourserver:8000`.
+-----3.1. Configure the POST destination for PogoDroid as `http://ipofyourserver:8000`
 
 -----3.2. To login into PogoDroid you need to be a [Patreon supporter](https://www.patreon.com/user?u=14159560).  Become a supporter and link your account to Discord.  
 
