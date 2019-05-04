@@ -1,0 +1,75 @@
+## Phone Setup
+#### Lineage Install & Rooting
+You need a device (phone) with root, running Lineage OS, with Magisk, PogoDroid and RGC installed.
+1. Phone - Aquire one of the phones on this list.  (https://github.com/Map-A-Droid/MAD-device-list)
+
+2. Lineage OS - Your phone needs to have an unlocked bootloader and be able to support applications running as root. Its recommended that you install [Lineage OS](https://lineageos.org/).  They have good installation instructions for each device.  Follow the Lineage instructions then comeback for the next step.  Make sure to install the Playstore as described in the Lineage instructions.  If you are an expert you can use a different OS, if not use Lineage.
+
+2.1. Note, you not only need a phone on the MAD Device List, but you also need a version of that phone that can have Lineage installed.  For ex. Samsung has numerous versions numbers of the S5.  Some can have Lineage installed and others cant.  Lineage lists the phone version numbers that it is compatible with.
+
+3. Magisk - Install [Magisk](https://www.xda-developers.com/how-to-install-magisk/) to root the phone via recovery. 
+
+3.1. Repackage the MagiskManager App and add to Magisk Hide. Make sure to delete the folder `/sdcard/MagiskManager` after repackaging.
+
+#### Applications
+##### Pogo, RGC, PogoDroid
+1. Pogo - Install the PoGo app from the Play Store.
+
+-----1.1. Add Pogo to Magisk Hide
+
+-----1.2. Inside of Magisk run the Safetynet Check.  You need to see all green.
+>It's necessary to pass the Safetynet check to run the game on rooted phones. Check the Safetynet status in the MagiskManager App.
+
+2. RGC - Install [RGC (Remote GPS Controller)](https://github.com/Map-A-Droid/MAD/blob/master/APK/RemoteGpsController.apk)
+ 
+-----2.1. RGC must be converted to a system app after it is installed.
+
+-----2.2. Install [link2sd](https://play.google.com/store/apps/details?id=com.buak.Link2SD).  Once installed go into Link2sd and convert RGC to a system app.
+
+-----2.3. In Lineage go into `Settings`, `Developer Options`.  Click on `Select mock location App`, select RGC.
+
+-----2.4. Here are the configuration options for RGC
+
+**Socket section**
+* -Socket = `ws://ipofyourserver:8080`
+* -Websocket origin = pick a short name for your phone, this will need to match what you put in PogoDroid.  This Origin needs to be unique per running python instance.
+* -Auth = off
+
+**Rooted devices section**
+* -Reset GMS data = On
+* -Override OOM = Off
+
+**Location Section**
+* -Reset AGPS data continuously = Off
+* -Reset AGPS once = Off
+* -Use Android Mock Location = On
+
+**General Section**
+* -Start on Boot = On
+* -Start RGC Delay = 0
+* -Start services on appstart = On
+* -Start mediaprojection on appstart = Off
+
+3. PogoDroid - Install [PogoDroid](https://www.maddev.de/apk/PogoDroid.apk) (only necessary for MITM mode) on the phone.
+ 
+-----3.1. Configure the POST destination for PogoDroid as `http://ipofyourserver:8000`.
+
+-----3.2. To login into PogoDroid you need to be a [Patreon supporter](https://www.patreon.com/user?u=14159560).  Become a supporter and link your account to Discord.  
+
+-----3.3. You can obtain a token by clicking on `Get Token` in PogoDroid and sending the command `!settoken <your_token>` to the MAD Discord Bot.
+
+4. Turn on Airplane mode and make sure Wifi is still connected.
+
+5. Before we finish, go inside of Magisk and run the Safetynet Check one last time.  You need to see all green before proceeding.
+
+#### Rubberbanding
+If you are experiencing weird and quick GPS jumps to the actual location from the phone, you can try these steps to fix it.
+
+**Keep in mind that any of these possible fixes can cause boot loops or crashes. Please create a backup of your phone, if you don't want to start over.**
+
+ - Use tinfoil around your phone (seriously)
+ - Enable GMS reset
+ - Disable Google Play Services background data
+ - Set the device to GPS only
+ - Disable Wi-Fi location (same settings tab as GPS)
+ - Try flightmode with only Wi-Fi enabled
