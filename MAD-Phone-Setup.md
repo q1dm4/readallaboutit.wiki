@@ -26,7 +26,7 @@ You need a device (phone) with root, running Lineage OS, with Magisk, PogoDroid 
  
 -----2.1. RGC must be converted to a system app after it is installed.
 
------2.2. Install [link2sd](https://play.google.com/store/apps/details?id=com.buak.Link2SD).  Once installed go into Link2sd and convert RGC to a system app.
+-----2.2. Install [link2sd](https://play.google.com/store/apps/details?id=com.buak.Link2SD).  Once installed go into Link2sd, you may be prompted to give it super user, if so do it.  Scroll down and find RGC.  Click on it, go to the menu and convert RGC to a system app.  It may ask you to reboot, if so do so.
 
 -----2.3. In Lineage go into `Settings`, `Developer Options`.  Click on `Select mock location App`, select RGC.
 
