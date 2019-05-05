@@ -1,5 +1,13 @@
 ## Phone Setup
-#### Lineage Install & Rooting
+Contents
+- Lineage Install & Rooting
+- Magisk and Smali Patcher
+- Pogo & RGC
+- PogoDroid
+- Final Steps
+- Rubberbanding troubleshooting (GPS being jumpy)
+
+### Lineage Install & Rooting
 You need a device (phone) with root, running Lineage OS, with Magisk, PogoDroid and RGC installed.
 1. Phone - Aquire one of the phones on this list.  (https://github.com/Map-A-Droid/MAD-device-list)
 
@@ -9,7 +17,7 @@ You need a device (phone) with root, running Lineage OS, with Magisk, PogoDroid 
 * Samsung S5 G900V and G900A are confirmed NOT to work.  G900T DOES work.
 * Moto G4 works, but the Amazon edition of the Moto G4 that pushes ads does NOT work.
 
-#### Magisk and Smali Patcher
+### Magisk and Smali Patcher
 1. Magisk - Install [Magisk](https://www.xda-developers.com/how-to-install-magisk/) to root the phone via recovery. 
 * You need version 18.1 of Magisk, nothing else works.
 * You need version 7.1.1 of Magisk Manager or lower.
@@ -24,7 +32,7 @@ You need a device (phone) with root, running Lineage OS, with Magisk, PogoDroid 
 
 
 ### Applications Part 1 - Pogo & RGC
-#### Pogo
+### Pogo
 1. Pogo - Install the PoGo app from the Play Store.
 
 -----1.1. Add Pogo to Magisk Hide
@@ -32,7 +40,7 @@ You need a device (phone) with root, running Lineage OS, with Magisk, PogoDroid 
 -----1.2. Inside of Magisk run the Safetynet Check.  You need to see all green.
 >It's necessary to pass the Safetynet check to run the game on rooted phones. Check the Safetynet status in the MagiskManager App.
 
-#### RGC
+### RGC
 
 2. RGC - Install [RGC (Remote GPS Controller)](https://github.com/Map-A-Droid/MAD/blob/master/APK/RemoteGpsController.apk)
  
