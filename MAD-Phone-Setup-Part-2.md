@@ -1,24 +1,22 @@
-#### PogoDroid
+#### Applications Part 2 - PogoDroid
 
-3. PogoDroid - Install [PogoDroid](https://www.maddev.de/apk/PogoDroid.apk) (only necessary for MITM mode) on the phone.
+1. Install [PogoDroid](https://www.maddev.de/apk/PogoDroid.apk) (only necessary for MITM mode) on the phone.
  
------3.1. Configure the POST destination for PogoDroid as `http://ipofyourserver:8000`
+2. To login to PogoDroid you need to be a [Patreon supporter](https://www.patreon.com/user?u=14159560).  Become a supporter and link your account to Discord.  
 
------3.2. To login into PogoDroid you need to be a [Patreon supporter](https://www.patreon.com/user?u=14159560).  Become a supporter and link your account to Discord.  
+* 2.1. You can obtain a token by clicking on `Get Token` in PogoDroid and sending the command `!settoken <your_token>` to the MAD Discord Bot.
 
------3.3. You can obtain a token by clicking on `Get Token` in PogoDroid and sending the command `!settoken <your_token>` to the MAD Discord Bot.
+-----------So this part I only documented after I already had one phone setup.-----------  
 
------------So this part I only documented after I already had one phone setup.  
+3. Click "Get Refresh Token", then when you get to the next page it will tell you to copy a password and API Token.  Copy both, put them in a notepad (if you dont have a notepad app, nows the time to get one).  I think the API is not used, but still copy/paste both.  
 
------------3.3.1. Click "Get Refresh Token", then when you get to the next page it will tell you to copy a password and API Token.  Copy both, put them in a notepad (if you dont have a notepad app, nows the time to get one).  I think the API is useless, but still copy/paste both.  
+4. On next screen login with the password they just gave you.  Click "Passwords" on the top.
 
------------3.3.2. On next screen login with the password they just gave you.  Click "Passwords" on the top.
+5. On the password page it should tell you your Device Count allowed.  Below that it shows you the password for your phones.  If your adding a new phone, create a new password.  Copy that into a notepad.  Logout of this whole thing.
 
------------3.3.3. On the password page it should tell you your Device Count allowed.  Below that it shows you the password for your phones.  If your adding a new phone, create a new password.  Copy that into a notepad.  Logout of this whole thing.
+6. Go back to PogoDroid.  Use your email address and that new "Device Password" you setup in the previous step to login.
 
------------3.3.4. Go back to PogoDroid.  Use your email address and that new "Device Password" you setup in the previous step to login.
-
-4. Now time to configure PogoDroid
+7. Now time to configure PogoDroid
 
 **External Communication Section**
 * -Disable external comm = Off
