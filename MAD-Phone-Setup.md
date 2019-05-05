@@ -95,9 +95,18 @@ Here are the configuration options for RGC
 * -Enable OOm override = On
 * -Test feature: Mock location patching = Off
 
-5. Turn on Airplane mode and make sure Wifi is still connected.
+### Smali Patcher version 4.9
+-I used this to get a Galaxy S5 and Moto G4 to work
+1. Follow the instructions here to download and install [Smali Patcher Forum](https://forum.xda-developers.com/apps/magisk/module-smali-patcher-0-7-t3680053)
+2. Download link if you need it [Smali 4.9 download](https://forum.xda-developers.com/apps/magisk/module-smali-patcher-0-7-t3680053)
+3. Once you are finished installing and reboot the phone, go into Magisk, Menu, Modules.  You should see Smali Patcher listed.  
 
-6. Before we finish, go inside of Magisk and run the Safetynet Check one last time.  You need to see all green before proceeding.
+Final Steps
+
+* Turn on Airplane mode and make sure Wifi is still connected.
+
+* Before we finish, go inside of Magisk and run the Safetynet Check one last time.  You need to see all green before proceeding.
+
 
 #### Rubberbanding
 If you are experiencing weird and quick GPS jumps to the actual location from the phone, you can try these steps to fix it.
