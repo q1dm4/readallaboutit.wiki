@@ -5,16 +5,25 @@ You need a device (phone) with root, running Lineage OS, with Magisk, PogoDroid 
 
 2. Lineage OS - Your phone needs to have an unlocked bootloader and be able to support applications running as root. Its recommended that you install [Lineage OS](https://lineageos.org/).  They have good installation instructions for each device.  Follow the Lineage instructions then comeback for the next step.  Make sure to install the Playstore as described in the Lineage instructions.  If you are an expert you can use a different OS, if not use Lineage.
 
-2.1. Note, you not only need a phone on the MAD Device List, but you also need a version of that phone that can have Lineage installed.  For ex. Samsung has numerous versions numbers of the S5.  Some can have Lineage installed and others cant.  Lineage lists the phone version numbers that it is compatible with.
+* Note, you not only need a phone on the MAD Device List, but you also need a version of that phone that can have Lineage installed.  For ex. Samsung has numerous versions numbers of the S5.  Some can have Lineage installed and others cant.  Lineage lists the phone version numbers that it is compatible with.
+* Samsung S5 G900V and G900A are confirmed NOT to work.  G900T DOES work.
+* Moto G4 works, but the Amazon edition of the Moto G4 that pushes ads does NOT work.
 
-3. Magisk - Install [Magisk](https://www.xda-developers.com/how-to-install-magisk/) to root the phone via recovery. 
+#### Magisk and Smali Patcher
+1. Magisk - Install [Magisk](https://www.xda-developers.com/how-to-install-magisk/) to root the phone via recovery. 
 * You need version 18.1 of Magisk, nothing else works.
-* download it here
-* https://github.com/topjohnwu/Magisk/releases
+* You need version 7.1.1 of Magisk Manager or lower.
+2. Download it here https://github.com/topjohnwu/Magisk/releases
+3. Repackage the MagiskManager App and add to Magisk Hide. Make sure to delete the folder `/sdcard/MagiskManager` after repackaging.
 
-3.1. Repackage the MagiskManager App and add to Magisk Hide. Make sure to delete the folder `/sdcard/MagiskManager` after repackaging.
+### Smali Patcher version 4.9
+-I used this to get a Galaxy S5 and Moto G4 to work
+1. Follow the instructions here to download and install [Smali Patcher Forum](https://forum.xda-developers.com/apps/magisk/module-smali-patcher-0-7-t3680053)
+2. Download link if you need it [Smali 4.9 download](https://forum.xda-developers.com/apps/magisk/module-smali-patcher-0-7-t3680053)
+3. Once you are finished installing and reboot the phone, go into Magisk, Menu, Modules.  You should see Smali Patcher listed.  
 
-### Applications - Pogo, RGC, PogoDroid
+
+### Applications Part 1 - Pogo & RGC
 #### Pogo
 1. Pogo - Install the PoGo app from the Play Store.
 
@@ -95,11 +104,7 @@ Here are the configuration options for RGC
 * -Enable OOm override = On
 * -Test feature: Mock location patching = Off
 
-### Smali Patcher version 4.9
--I used this to get a Galaxy S5 and Moto G4 to work
-1. Follow the instructions here to download and install [Smali Patcher Forum](https://forum.xda-developers.com/apps/magisk/module-smali-patcher-0-7-t3680053)
-2. Download link if you need it [Smali 4.9 download](https://forum.xda-developers.com/apps/magisk/module-smali-patcher-0-7-t3680053)
-3. Once you are finished installing and reboot the phone, go into Magisk, Menu, Modules.  You should see Smali Patcher listed.  
+
 
 Final Steps
 
