@@ -8,6 +8,9 @@ You need a device (phone) with root, running Lineage OS, with Magisk, PogoDroid 
 2.1. Note, you not only need a phone on the MAD Device List, but you also need a version of that phone that can have Lineage installed.  For ex. Samsung has numerous versions numbers of the S5.  Some can have Lineage installed and others cant.  Lineage lists the phone version numbers that it is compatible with.
 
 3. Magisk - Install [Magisk](https://www.xda-developers.com/how-to-install-magisk/) to root the phone via recovery. 
+* You need version 18.1 of Magisk, nothing else works.
+* download it here
+* https://github.com/topjohnwu/Magisk/releases
 
 3.1. Repackage the MagiskManager App and add to Magisk Hide. Make sure to delete the folder `/sdcard/MagiskManager` after repackaging.
 
