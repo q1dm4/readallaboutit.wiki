@@ -12,22 +12,13 @@ Follow one of the guides below to get the basic prerequisites installed:
 
 You will also need a MySQL server installed:
 
+
  * [MySQL Install](https://github.com/foreverstamp/readallaboutit/wiki/RM-Installing-MySQL)
 
-## Credentials
-***********
 
-* You'll need an active Pokemon Trainer Club account or Google account
-* Get a :doc:`google-maps`
+## Downloading the Application
 
-Downloading the Application
-***************************
-
-To run a copy from the latest ``develop`` branch in ``git`` you can clone the repository:
-
-.. code-block:: bash
-
-  git clone https://github.com/cecpk/OSM-Rocketmap.git
+* git clone https://github.com/cecpk/OSM-Rocketmap.git
 
 ## Installing Modules
 
