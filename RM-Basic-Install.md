@@ -126,31 +126,13 @@ You can update with a few quick commands:
 *   pip install -r requirements.txt --upgrade (Prepend sudo -H on Linux)
 *   npm run build
 
+## Getting the icons to work
 
-### $$$$$$$$$$$$ Deprecated, kept for reference $$$$$$$$$$$$$$$
-
-Read through the available options and set all the required CLI flags to start your own server. At a minimum you will need to provide a location, account login credentials, and a :doc:`google maps key <google-maps>`.
-
-The most basic config you could use would look something like this:
-
- python ./runserver.py -ac accounts.csv -st 10 \
- -l "a street address or lat/lng coords here" -k "MAPS_KEY_HERE" \
-
-Let's run through this startup command to make sure you understand what flags are being set.
-Things to Know
-**************
-
- * You may want to use more than one account to scan with RocketMap. `Here <https://rocketmap.readthedocs.io/en/develop/first-run/multi-account.html>`_ is how to use as many accounts as your heart desires.
- * Your accounts need to complete the tutorial before they will be any use to RocketMap! `Here <https://rocketmap.readthedocs.io/en/develop/first-run/tutorial.html>`_ is how do that with RM.
- * You might experience your accounts encountering Captchas at some point. `Here <https://rocketmap.readthedocs.io/en/develop/first-run/captchas.html>`_ is how we handle those.
- * Due to recent updates, you might experience a shaddow ban. `Here <https://rocketmap.readthedocs.io/en/develop/first-run/Blinding.html>`_ is what you need to know.
- * All of these flags can be set inside of a configuration file to avoid clutter in the command line. Go `here <http://rocketmap.readthedocs.io/en/develop/first-run/configuration-files.html>`_ to see how.
- * A full list of all commands are available `here. <https://rocketmap.readthedocs.io/en/develop/first-run/commandline.html>`_
- * A few tools to help you along the way are located `here. <https://rocketmap.readthedocs.io/en/develop/extras/Community-Tools.html>`_
-
-
-
-
-Watch the `latest changes <https://github.com/RocketMap/RocketMap/commits/develop>`_ on `Discord <https://discord.gg/RocketMap>`_ to know when updating will require commands other than above.
-
-IMPORTANT Some updates will include database changes that run on first startup. You should run only one``runserver.py`` command until you are certain that the DB has been updated. You will know almost immediately that your DB needs updating if **Detected database version x, updating to x** is printed in the console. This can take a while so please be patient. Once it's done, you can start all your instances like you normally would.
+1. git clone this into your OSM-rocketmap directory https://github.com/ZeChrales/PogoAssets/
+* you should now have a folder named PogoAssets in your osm-rocketmap folder.
+2. In the rocketmap config.ini change these:
+* pogo-assets: c:\osm-rocketmap\PogoAssets  (dont forget to remove the # at the begging of the line)
+* generatate-images (just remove the # to make it active)
+3. Install ImageMagik https://imagemagick.org/index.php
+* Checked off all the options when asked what options to install.
+4. Restart RocketMap
