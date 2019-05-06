@@ -9,10 +9,11 @@ Contents
 - Rubberbanding troubleshooting (GPS being jumpy)
 
 ### Lineage Install & Rooting
-You need a device (phone) with root, running Lineage OS, with Magisk, Smali, PogoDroid and RGC installed.
-1. Phone - Aquire one of the phones on this list.  (https://github.com/Map-A-Droid/MAD-device-list)
+You need a device (phone) with root, running Lineage OS, with Magisk, Smali, PogoDroid and RGC installed.  Read steps 1 through 3 before you do anything.
 
-2. Lineage OS - Your phone needs to have an unlocked bootloader and be able to support applications running as root. Its recommended that you install [Lineage OS](https://lineageos.org/).  They have good installation instructions for each device.  Follow the Lineage instructions then comeback for the next step.  Make sure to install the Playstore as described in the Lineage instructions.  If you are an expert you can use a different OS, if not use Lineage.
+1. Phone - Aquire one of the phones on this list.  (https://github.com/Map-A-Droid/MAD-device-list).  Some phones need to be a certain version number to work, see below.
+
+2. Lineage OS - Your phone needs to have an unlocked bootloader and be able to support applications running as root. Its recommended that you install [Lineage OS](https://lineageos.org/).  They have good installation instructions for each device.  Make sure to install the Playstore as described in the Lineage instructions.  If you are an expert you can use a different OS, if not use Lineage.
 
 * Note, you not only need a phone on the MAD Device List, but you also need a version of that phone that can have Lineage installed.  For ex. Samsung has numerous versions numbers of the S5.  Some can have Lineage installed and others cant.  Lineage lists the phone version numbers that it is compatible with.
 * Samsung S5 G900V and G900A are confirmed NOT to work.  G900T DOES work.
