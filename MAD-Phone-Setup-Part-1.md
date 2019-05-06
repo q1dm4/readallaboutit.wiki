@@ -1,6 +1,6 @@
 ## Phone Setup
-Contents
-- Lineage Install & Rooting
+#### Contents
+- Lineage Install
 - Magisk and Smali Patcher
 - Pogo
 - RGC
@@ -8,7 +8,7 @@ Contents
 - Final Steps
 - Rubberbanding troubleshooting (GPS being jumpy)
 
-### Lineage Install & Rooting
+### Summary of what your about to do
 You need a device (phone) with root, running Lineage OS, with Magisk, Smali, PogoDroid and RGC installed.  
 Summary of the phone requirements.
 - You need a phone on the MAD device list.
@@ -16,6 +16,10 @@ Summary of the phone requirements.
 - A phone model frequently has different versions, some compatible, some not.  ex. Samsung S5 G900V and G900A are confirmed NOT to work.  G900T DOES work. 
 - While installing Lineage you need to install Google Apps.
 - Next you install Magisk and Smali to give applications on your phone super user rights.
+- Then install Pogo.
+- Finally install and configure RGC and PogoDroid
+
+### Phone and Lineage Install
 
 1. Phone - Aquire one of the phones on this list.  (https://github.com/Map-A-Droid/MAD-device-list).  Some phones need to be a certain version number to work, see below.
 
