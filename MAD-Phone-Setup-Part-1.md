@@ -2,13 +2,14 @@
 Contents
 - Lineage Install & Rooting
 - Magisk and Smali Patcher
-- Pogo & RGC
+- Pogo
+- RGC
 - PogoDroid
 - Final Steps
 - Rubberbanding troubleshooting (GPS being jumpy)
 
 ### Lineage Install & Rooting
-You need a device (phone) with root, running Lineage OS, with Magisk, PogoDroid and RGC installed.
+You need a device (phone) with root, running Lineage OS, with Magisk, Smali, PogoDroid and RGC installed.
 1. Phone - Aquire one of the phones on this list.  (https://github.com/Map-A-Droid/MAD-device-list)
 
 2. Lineage OS - Your phone needs to have an unlocked bootloader and be able to support applications running as root. Its recommended that you install [Lineage OS](https://lineageos.org/).  They have good installation instructions for each device.  Follow the Lineage instructions then comeback for the next step.  Make sure to install the Playstore as described in the Lineage instructions.  If you are an expert you can use a different OS, if not use Lineage.
