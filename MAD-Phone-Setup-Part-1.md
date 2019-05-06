@@ -29,7 +29,7 @@ Summary of the phone requirements.
 * Samsung S5 G900V and G900A are confirmed NOT to work.  G900T DOES work.
 * Moto G4 works, but the Amazon edition of the Moto G4 that pushes ads does NOT work.
 
-### Magisk and Smali Patcher
+### Magisk
 1. Magisk - Install [Magisk](https://www.xda-developers.com/how-to-install-magisk/) to root the phone via recovery. 
 * You need version 18.1 of Magisk, nothing else works.
 * You need version 7.1.1 of Magisk Manager or lower.
