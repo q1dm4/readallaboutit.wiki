@@ -25,7 +25,7 @@
 * -Disable last sent notifications = On
 * -Auth = Off
 
-**External Communication Section**
+**Apps**
 * -Broken: Repackage - don't touch
 * -Export Settings - don't touch
 * -Injection Delay - don't touch
