@@ -39,8 +39,8 @@ Summary of the phone requirements.
 3. Repackage the MagiskManager App and add to Magisk Hide. Make sure to delete the folder `/sdcard/MagiskManager` after repackaging.
 
 ### Smali Patcher version 4.9
--I used this to get a Galaxy S5 and Moto G4 to work
-1. Follow the instructions here to download and install [Smali Patcher Forum](https://forum.xda-developers.com/apps/magisk/module-smali-patcher-0-7-t3680053)
+-I used this to get a Galaxy S5 and Moto G4 to work, I am unsure if its needed on all phones.
+1. Follow the instructions here to download and install, here's the [Smali Patcher Forum](https://forum.xda-developers.com/apps/magisk/module-smali-patcher-0-7-t3680053)
 2. Download link if you need it [Smali 4.9 download](https://forum.xda-developers.com/apps/magisk/module-smali-patcher-0-7-t3680053)
 3. Once you are finished installing and reboot the phone, go into Magisk, Menu, Modules.  You should see Smali Patcher listed.  
 
