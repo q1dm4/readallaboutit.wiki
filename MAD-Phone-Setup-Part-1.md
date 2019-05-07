@@ -13,7 +13,7 @@ You need a device (phone) with root, running Lineage OS, with Magisk, Smali, Pog
 Summary of the phone requirements.
 - You need a phone on the MAD device list.
 - Your phone also has to be compatible with Lineage OS, which means it needs a bootloader that can be unlocked.
-- A phone model frequently has different versions, some compatible, some not.  ex. Samsung S5 G900V and G900A are confirmed NOT to work.  G900T DOES work. 
+- A phone model frequently has different versions, some compatible, some not.  ex. The Samsung Galaxy S5 G900V and G900A are confirmed NOT to work.  G900T DOES work. 
 - While installing Lineage you need to install Google Apps.
 - Next you install Magisk and Smali to give applications on your phone super user rights.
 - Then install Pogo.
