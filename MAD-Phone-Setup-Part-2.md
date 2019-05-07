@@ -10,13 +10,15 @@
 
 3. Click "Get Refresh Token", then when you get to the next page it will tell you to copy a password and API Token.  Copy both, put them in a notepad (if you dont have a notepad app, nows the time to get one).  I think the API is not used, but still copy/paste both.  
 
-4. On next screen login with the password they just gave you.  Click "Passwords" on the top.
+4. On next screen login with the password they just gave you.  
 
-5. On the password page it should tell you your Device Count allowed.  Below that it shows you the password for your phones.  If your adding a new phone, create a new password.  Copy that into a notepad.  Logout of this whole thing.
+5. Once logged in, click "Passwords" on the top.
 
-6. Go back to PogoDroid.  Use your email address and that new "Device Password" you setup in the previous step to login.
+6. On the password page it should tell you your Device Count allowed.  Below that it shows you the password for your phones.  If your adding a new phone, create a new password.  Copy that into a notepad.  Each phone needs its own password. Logout of this whole thing.
 
-7. Now time to configure PogoDroid
+7. Go back to PogoDroid.  Use your email address and that new "Device Password" you setup in the previous step.
+
+8. Now time to configure PogoDroid
 
 **External Communication Section**
 * -Disable external comm = Off
