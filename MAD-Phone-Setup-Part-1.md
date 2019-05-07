@@ -87,4 +87,4 @@ Here are the configuration options for RGC
 * -Start services on appstart = On
 * -Start mediaprojection on appstart = Off
 
-## Continue here [Phone Setup Part 2](https://github.com/foreverstamp/readallaboutit/wiki/MAD-Phone-Setup-Part-2)
+## Continue here [Phone Setup Part 2](https://github.com/q1dm4/readallaboutit/wiki/MAD-Phone-Setup-Part-2)
