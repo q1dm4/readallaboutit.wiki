@@ -9,7 +9,7 @@
 - Rubberbanding troubleshooting (GPS being jumpy)
 
 ### Summary of what your about to do
-You need a device (phone) with root, running Lineage OS, with Magisk, Smali, PogoDroid and RGC installed.  
+You need a phone with root access, running Lineage OS, with Magisk, Smali, PogoDroid and RGC installed.  
 Summary of the phone requirements.
 - You need a phone on the MAD device list.
 - Your phone also has to be compatible with Lineage OS, which means it needs a bootloader that can be unlocked.
