@@ -29,6 +29,8 @@ Summary of the phone requirements.
 * Samsung S5 G900V and G900A are confirmed NOT to work.  G900T DOES work.
 * Moto G4 works, but the Amazon edition of the Moto G4 that pushes ads does NOT work.
 
+4. Once you have Lineage installed and the Google Apps with the Playstore, move on to Magisk.
+
 ### Magisk
 1. Magisk - Install [Magisk](https://www.xda-developers.com/how-to-install-magisk/) to root the phone via recovery. 
 * You need version 18.1 of Magisk, nothing else works.
