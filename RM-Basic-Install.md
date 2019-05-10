@@ -46,14 +46,17 @@ Now you can install all the Python dependencies, make sure you're still in the d
 
 **Windows:**
 
-before the requirements doc, I had to manually cython
+### before the requirements doc, I had to manually cython, pyproj, and mysqlclient
 
 * pip install cython.
 
 Additionally I had to manually install Pyproj using a whl
-* Install Pyproj on windows
 * https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyproj 
 * pyproj‑1.9.6‑cp27‑cp27m‑win32.whl
+* pip install pyproj‑1.9.6‑cp27‑cp27m‑win32.whl
+
+* https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysqlclient
+* pip install mysqlclient-1.4.2-cp36-cp36m-win32.whl
 
 Now follow the install for the requirements doc
 
