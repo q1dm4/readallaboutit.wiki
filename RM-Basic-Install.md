@@ -7,7 +7,7 @@ These instructions cover an installation from the develop branch in git.
 
 Follow one of the guides below to get the basic prerequisites installed:
 
- * https://github.com/foreverstamp/readallaboutit/wiki/RM-Windows-Prerequisites
+ * https://github.com/q1dm4/readallaboutit/wiki/RM-Windows-Prerequisites
  * :doc:`linux`
 
 You will also need a MySQL server installed:
