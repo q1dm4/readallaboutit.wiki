@@ -1,9 +1,13 @@
-# Apache Reverse Proxy on Windows
+# Apache Reverse Proxy
 ## Description
-The following explains how to setup an Apache Reverse Proxy Server on a Windows machine running RocketMap.
+**A linux version is here**, all credit to the RocketMap team for the linked instructions.  [Apache Reverse Proxy Linux Setup](https://rocketmap.readthedocs.io/en/develop/advanced-install/apache2.html)
+
+The following explains how to setup an **Apache Reverse Proxy Server on a Windows** machine running RocketMap.
 RocketMap runs on port 5000.  The configuration has Apache accepting requests on port 8081 and then passing them on to RocketMap on port 5000 on the same server.  Apache has password protected the RocketMap site with a single user named "rmuser".
 
-## Instructions
+
+
+## Instructions for Windows Installs
 Example is for a server with IP 192.168.1.10, port 8081, supermaprm.com and user rmuser.  Insert your IP, port, domain and desired username.
 1. Install Apache 2.4 on Windows using files from here: https://www.apachehaus.com/cgi-bin/download.plx   If there are prerequisites needed, install them.
 2. Install in the default directory C:\Apache24
