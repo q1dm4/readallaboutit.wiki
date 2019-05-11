@@ -25,21 +25,21 @@ Summary of the phone requirements.
 
 2. Lineage OS - Your phone needs to have an unlocked bootloader and be able to support applications running as root. Its recommended that you install [Lineage OS](https://lineageos.org/).  They have good installation instructions for each device.  Make sure to install the Playstore as described in the Lineage instructions.  If you are an expert you can use a different OS, if not use Lineage.
 
-* Note, you not only need a phone on the MAD Device List, but you also need a version of that phone that can have Lineage installed.  For ex. Samsung has numerous versions numbers of the S5.  Some can have Lineage installed and others cant.  Lineage lists the phone version numbers that it is compatible with.
-* Samsung S5 G900V and G900A are confirmed NOT to work.  G900T DOES work.
-* Moto G4 works, but the Amazon edition of the Moto G4 that pushes ads does NOT work.
+     * Note, you not only need a phone on the MAD Device List, but you also need a version of that phone that can have Lineage installed.  For ex. Samsung has numerous versions numbers of the S5.  Some can have Lineage installed and others cant.  Lineage lists the phone version numbers that it is compatible with.
+     * Samsung S5 G900V and G900A are confirmed NOT to work.  G900T DOES work.
+     * Moto G4 works, but the Amazon edition of the Moto G4 that pushes ads does NOT work.
 
 4. Once you have Lineage installed and the Google Apps with the Playstore, move on to Magisk.
 
 ### Magisk
 1. Magisk - Install [Magisk](https://www.xda-developers.com/how-to-install-magisk/) to root the phone via recovery. 
-* You need version 18.1 of Magisk, nothing else works.
-* You need version 7.1.1 of Magisk Manager or lower.
+     * You need version 18.1 of Magisk, nothing else works.
+     * You need version 7.1.1 of Magisk Manager or lower.
 2. Download it here https://github.com/topjohnwu/Magisk/releases
 3. Repackage the MagiskManager App and add to Magisk Hide. Make sure to delete the folder `/sdcard/MagiskManager` after repackaging.
 
 ### Smali Patcher version 4.9
--I used this to get a Galaxy S5 and Moto G4 to work, I am unsure if its needed on all phones.
+I used this to get a Galaxy S5 and Moto G4 to work, I am unsure if its needed on all phones.
 1. Follow the instructions here to download and install, here's the [Smali Patcher Forum](https://forum.xda-developers.com/apps/magisk/module-smali-patcher-0-7-t3680053)
 2. Download link if you need it [Smali 4.9 download](https://forum.xda-developers.com/apps/magisk/module-smali-patcher-0-7-t3680053)
 3. Once you are finished installing and reboot the phone, go into Magisk, Menu, Modules.  You should see Smali Patcher listed.  
@@ -49,22 +49,22 @@ Summary of the phone requirements.
 ### Pogo
 1. Pogo - Install the PoGo app from the Play Store.
 
------1.1. Add Pogo to Magisk Hide
+     1.1. Add Pogo to Magisk Hide
 
------1.2. Inside of Magisk run the Safetynet Check.  You need to see all green.
+     1.2. Inside of Magisk run the Safetynet Check.  You need to see all green.
 >It's necessary to pass the Safetynet check to run the game on rooted phones. Check the Safetynet status in the MagiskManager App.
 
 ### RGC
 
 2. RGC - Install [RGC (Remote GPS Controller)](https://github.com/Map-A-Droid/MAD/blob/master/APK/RemoteGpsController.apk)
  
------2.1. RGC must be converted to a system app after it is installed.
+     2.1. RGC must be converted to a system app after it is installed.
 
------2.2. Install [link2sd](https://play.google.com/store/apps/details?id=com.buak.Link2SD).  Once installed go into Link2sd, you may be prompted to give it super user, if so do it.  Scroll down and find RGC.  Click on it, go to the menu and convert RGC to a system app.  It may ask you to reboot, if so do so.
+     2.2. Install [link2sd](https://play.google.com/store/apps/details?id=com.buak.Link2SD).  Once installed go into Link2sd, you may be prompted to give it super user, if so do it.  Scroll down and find RGC.  Click on it, go to the menu and convert RGC to a system app.  It may ask you to reboot, if so do so.
 
------2.3. In Lineage go into `Settings`, `Developer Options`.  Click on `Select mock location App`, select RGC.
+     2.3. In Lineage go into `Settings`, `Developer Options`.  Click on `Select mock location App`, select RGC.
 
------2.4. Open RGC, grant it super user rights if asked.  Select allow for anything it asks access for.
+     2.4. Open RGC, grant it super user rights if asked.  Select allow for anything it asks access for.
 Here are the configuration options for RGC
 
 **Socket section**
@@ -73,7 +73,7 @@ Here are the configuration options for RGC
 * -Auth = off
 
 **Rooted devices section**
-* -Reset GMS data = Off (Galaxy S5 and Moto G4 worked well with this on)
+* -Reset GMS data = Off (Galaxy S5 and Moto G4 worked well with this on, but there are mixed results. Start with it Off and turn it to on if you need to troubleshoot Rubberbanding issues)
 * -Override OOM = Off
 
 **Location Section**
