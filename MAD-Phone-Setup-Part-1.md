@@ -4,6 +4,7 @@
 - Magisk and Smali Patcher
 - Pogo
 - RGC
+- Link2sd / Systemizer Magisk Module
 - PogoDroid
 - Final Steps
 - Rubberbanding troubleshooting (GPS being jumpy)
@@ -58,9 +59,11 @@ I used this to get a Galaxy S5 and Moto G4 to work, I am unsure if its needed on
 
 2. RGC - Install [RGC (Remote GPS Controller)](https://github.com/Map-A-Droid/MAD/blob/master/APK/RemoteGpsController.apk)
  
-     2.1. RGC must be converted to a system app after it is installed.
+     2.1. RGC must be converted to a system app after it is installed.  There are two ways to do this, link2sd and Systemizer Magisk Module.  Start with Link2sd and then go to Systemizer if it doesnt work.
 
      2.2. Install [link2sd](https://play.google.com/store/apps/details?id=com.buak.Link2SD).  Once installed go into Link2sd, you may be prompted to give it super user, if so do it.  Scroll down and find RGC.  Click on it, go to the menu and convert RGC to a system app.  It may ask you to reboot, if so do so.
+
+     * If Link2sd didn't work try the Systemizer Magisk Module. You can find the download and instructions here [Systemizer Magisk Module](https://forum.xda-developers.com/apps/magisk/module-app-systemizer-t3477512)
 
      2.3. In Lineage go into `Settings`, `Developer Options`.  Click on `Select mock location App`, select RGC.
 
