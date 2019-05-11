@@ -9,7 +9,7 @@ Example is for a server with IP 192.168.1.10, port 8081, supermaprm.com and user
 2. Install in the default directory C:\Apache24
      * There are instructions on how to install Apache, make it a service, restart it etc.  I wont go into that here.  Make sure after install that you can start and stop Apache with out errors.  You should be able to pull up the test page by putting http://192.168.1.10 in your browser.
 3. Edit the Apache httpd.conf file in Notepad++, its located in C:\Apache24\conf\ 
-     * The Listen line should be changed to this "Listen 192.168.1.10:8081
+     * The Listen line should be changed to this "Listen 192.168.1.10:8081"
      * The Servername line should be changed to this "ServerName 192.168.1.10:8081"
 
 4. The following lines should be "un-commented" by removing the # at the beginning.
