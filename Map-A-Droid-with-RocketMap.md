@@ -37,6 +37,9 @@ pip3 install -r requirements.txt
 ```
 If you want to use OCR to scan raids or scanning for Quests, run with `requirements_ocr.txt` and install additional packages: `apt-get install tesseract-ocr python-opencv`
 
+For Windows go there for tesseract-ocr
+https://github.com/UB-Mannheim/tesseract/wiki
+On the screen of what to install i selected everything listed (need to refine this)
 
 ## MAD concept
 ![MAD concept graphic](static/concept.jpg)
