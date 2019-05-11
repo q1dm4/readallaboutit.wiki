@@ -54,6 +54,8 @@ cmd
 7. It puts a file called .htpasswd in c:\Apache24\bin   Notice its also referenced in the httpd-vhosts.conf file, so dont move it.  It encrypts the password in the file so if you look at it you wont be able to decipher the password.
 
 8. Stop and Start Apache.  You should be able to pull up RocketMap on your Windows box on both URLs. 
+
+URLs
  
      http://127.0.0.1:5000
      http://192.168.1.10:8081   (this one should prompt you for user/pass)
