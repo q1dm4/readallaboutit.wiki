@@ -73,7 +73,7 @@ Here are the configuration options for RGC
 * -Auth = off
 
 **Rooted devices section**
-* -Reset GMS data = On
+* -Reset GMS data = Off (Galaxy S5 and Moto G4 worked well with this on)
 * -Override OOM = Off
 
 **Location Section**
