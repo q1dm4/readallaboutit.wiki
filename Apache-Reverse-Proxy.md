@@ -12,9 +12,14 @@ Example is for a server with IP 192.168.1.10, port 8081 and user rmuser.  Insert
 
 The following lines should be "un-commented" by removing the #.
 
+LoadModule headers_module modules/mod_headers.so
+LoadModule proxy_module modules/mod_proxy.so
+LoadModule proxy_connect_module modules/mod_proxy_connect.so
+LoadModule proxy_http_module modules/mod_proxy_http.so
+LoadModule vhost_alias_module modules/mod_vhost_alias.so
+Include conf/extra/httpd-vhosts.conf
 
-
-
+ServerName 192.168.1.5:8081
 
 
 
