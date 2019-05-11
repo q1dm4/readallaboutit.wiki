@@ -1,14 +1,12 @@
 _all credit goes to https://rocketmap.readthedocs.io/  all documentation was taken from there and modified for forks of the master._
-# Basic Installation
 
-These instructions cover an installation from the develop branch in git.
+# RocketMap OSM Fork Installation on Windows
 
 ## Prerequisites
 
 Follow one of the guides below to get the basic prerequisites installed:
 
  * https://github.com/q1dm4/readallaboutit/wiki/RM-Windows-Prerequisites
- * :doc:`linux`
 
 You will also need a MySQL server installed:
 
