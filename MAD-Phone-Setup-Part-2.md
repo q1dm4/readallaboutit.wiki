@@ -41,6 +41,8 @@
 
 Final Steps
 
+* Go into Android Settings, Security, Lock Screen Swipe, change to None.  You dont want a lock screen.  Locking and unlocking your phone should bring you right to the desktop.
+
 * Turn on Airplane mode and make sure Wifi is still connected.
 
 * Before we finish, go inside of Magisk and run the Safetynet Check one last time.  You need to see all green before proceeding.
