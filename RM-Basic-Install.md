@@ -16,17 +16,11 @@ You will also need a MySQL server installed:
 
 ## Downloading the Application
 
+* from a command prompt at the C:\ type the line below
+
 * git clone https://github.com/cecpk/OSM-Rocketmap.git
 
-## Installing Modules
-
-At this point you should have the following:
-
- * Python 2.7
- * pip
- * RocketMap application folder
-
-First, open up your shell (``cmd.exe``/``terminal.app``) and change to the directory of RocketMap.
+* cd OSM-Rocketmap  (change to the directory of OSM-RocketMap)
 
 You can verify your installation like this:
 
@@ -46,30 +40,29 @@ Now you can install all the Python dependencies, make sure you're still in the d
 
 ### before the requirements doc, I had to manually cython, pyproj, and mysqlclient
 
-* pip install cython.
+* pip install cython
 
-Additionally I had to manually install Pyproj using a whl
-* https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyproj 
-* pyproj‑1.9.6‑cp27‑cp27m‑win32.whl
+Manually install Pyproj using a whl
+* go here to download https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyproj 
+* Grab this file, or the 64 bit version,,,,  pyproj‑1.9.6‑cp27‑cp27m‑win32.whl and copy it into C:\OSM-Rocketmap
+
 * pip install pyproj‑1.9.6‑cp27‑cp27m‑win32.whl
 
-* https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysqlclient
+Manually install mysqlclient using a whl
+* go here to download https://www.lfd.uci.edu/~gohlke/pythonlibs/#mysqlclient
+* Grab this file, or the 64 bit version,,,,  pip install mysqlclient-1.4.2-cp36-cp36m-win32.whl and copy it into C:\OSM-Rocketmap
+
 * pip install mysqlclient-1.4.2-cp36-cp36m-win32.whl
 
 Now follow the install for the requirements doc
 
 * pip install -r requirements.txt
 
-**Linux/OSX:**
-
-*   sudo -H pip install -r requirements.txt
-
 ## Building Front-End Assets
 
 In order to run from a git clone, you must compile the front-end assets with node. Make sure you have node installed for your platform:
 
  * `Windows/OSX <https://nodejs.org/en/download/>`_ (Click the Windows or Macintosh Installer respectively)
- * Linux -- refer to the `package installation <https://nodejs.org/en/download/package-manager/>`_ for your flavor of OS"
 
 Once node/npm is installed, open a command window and validation your install:
 
