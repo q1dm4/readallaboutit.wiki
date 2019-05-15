@@ -92,7 +92,8 @@ You need to have a few things in place in order to launch
 * Go to the configs folder, and open config.ini.example
 * Rename to config.ini
 * Modify these lines
-* * Database Settings, db name, db user, dg pass
+* * Database Settings, db-host, db-name, db-user, db-pass
+* * Enable db-cleanup
 * * Location
 
 To launch, run with the -os switch.  This launches the web portion only.
@@ -100,6 +101,10 @@ To launch, run with the -os switch.  This launches the web portion only.
 
 Once your setup is running, open your browser to http://localhost:5000 and your pokemon will begin to show up! Happy hunting!
 # http://localhost:5000 
+
+Get the Icons,, download pogo assets and then change config......
+install imagemagick and update config.....
+
 
 ## Updating the Application
 ************************
