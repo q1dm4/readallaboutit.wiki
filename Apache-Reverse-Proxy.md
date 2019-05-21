@@ -40,7 +40,7 @@ httpd-vhosts.conf
         <Location />
             AuthType Basic
             AuthName "Restricted Files"
-            AuthUserFile htdocs/.htpasswd
+            AuthUserFile bin/.htpasswd
             Require user rmuser
             ProxyPass http://localhost:5000/
             ProxyPassReverse http://localhost:5000/
