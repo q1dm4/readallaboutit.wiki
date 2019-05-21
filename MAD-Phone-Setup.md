@@ -136,3 +136,6 @@ Here are the configuration options for RGC
 * Turn on Airplane mode and make sure Wifi is still connected.
 
 * Before we finish, go inside of Magisk and run the Safetynet Check one last time.  You need to see all green before proceeding.
+
+NEW
+* Some phones have on screen buttons for home, back etc.  These can interfere with Quests.  You can download a free app called "Immersive - Low Level Immersive" in the Play store and auto hide these buttons.  Go into Magisk and give it Super User access.  Open it and hide the Navigation Bar.  To access the navigation bar, swipe up.
