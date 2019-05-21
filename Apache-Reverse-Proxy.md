@@ -33,8 +33,8 @@ httpd-vhosts.conf
 
      <VirtualHost *:8081>
         ServerName supermaprm.com
-        ErrorLog "logs/example.com-error.log"
-        CustomLog "logs/example.com-access.log" common
+        ErrorLog "logs/8081-error.log"
+        CustomLog "logs/8081-access.log" common
         ProxyRequests Off
         ProxyPreserveHost On
         <Location />
